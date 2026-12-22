@@ -14,6 +14,7 @@ I build data platforms that teams can use without asking the platform team for p
 ## Projects
 
 - [opensource-stackable-openmetadata](https://github.com/ThierryLobato/opensource-stackable-openmetadata): an open source data product vending machine. A team opens a pull request with a data contract (ODCS) and a product definition; the platform provides ingestion with dlt, bronze, silver and gold layers, contract checks and metadata registration. Every product chooses its own engine.
+- [airflow-duckdb-dbt-dataplatform](https://github.com/ThierryLobato/airflow-duckdb-dbt-dataplatform): an end-to-end data platform on a laptop. Airflow, DuckDB, dbt and Superset, with ODCS data contracts and OpenLineage lineage in OpenMetadata.
 
 ## Stack
 
